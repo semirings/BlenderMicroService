@@ -1,0 +1,21 @@
+[project]
+name = "myservice"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic-settings",
+  "prometheus-fastapi-instrumentator",
+  "sqlalchemy",          # optional
+  "alembic",             # optional
+]
+
+[tool.uvicorn]
+factory = false
+host = "0.0.0.0"
+port = 8000
+
+# (dev quality-of-life)
+[tool.ruff]    # if you add ruff later
+line-length = 100
